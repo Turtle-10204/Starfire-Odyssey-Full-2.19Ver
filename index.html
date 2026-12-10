@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Starfire Odyssey</title>
+    <link rel="icon" href="data:,">   <!-- 沒有網站小圖示：放一個空的，瀏覽器就不會去要 favicon.ico（之前的 404 訊息） -->
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script src="libraries/p5.min.js"></script>
+    <script src="libraries/p5.sound.min.js"></script>
+  </head>
+
+  <body>
+    <!-- 載入順序很重要：先設定與狀態，再各功能模組，最後才是 sketch.js -->
+    <script src="world_maps.js"></script>
+    <script src="config.js"></script>
+    <script src="state.js"></script>
+    <script src="assets.js"></script>
+    <script src="character_sprites.js"></script>
+    <script src="audio.js"></script>
+    <script src="maps_world1.js"></script>
+    <script src="maps_test.js"></script>
+    <script src="level_tiles.js"></script>
+    <script src="entities.js"></script>
+    <script src="miniboss_knight.js"></script>
+    <script src="mimic_cactus.js"></script>
+    <script src="bomb_beetle.js"></script>
+    <script src="sandstorm.js"></script>
+    <script src="prologue_script.js"></script>
+    <script src="prologue.js"></script>
+    <script src="prologue_music.js"></script>
+    <script src="dialog_voice.js"></script>
+    <script src="level_music.js"></script>
+    <script src="level_backdrops.js"></script>
+    <script src="mine_lights.js"></script>
+    <script src="airship_level.js"></script>
+    <script src="enemy_art.js"></script>
+    <script src="scene_art.js"></script>
+    <script src="player.js"></script>
+    <script src="boss_castle.js"></script>
+    <script src="world2_miner.js"></script>
+    <script src="world2_sandworm.js"></script>
+    <script src="world2_atmosphere.js"></script>
+    <script src="ui_hud.js"></script>
+    <script src="ui_modals.js"></script>
+    <script src="ui_screens.js"></script>
+    <script src="ui_startup.js"></script>
+    <script src="worldmap_art.js"></script>
+    <script src="ui_worldmap.js"></script>
+    <script src="input.js"></script>
+    <script src="save_system.js"></script>
+    <script src="level_flow.js"></script>
+    <script src="sketch.js"></script>
+  </body>
+</html>
